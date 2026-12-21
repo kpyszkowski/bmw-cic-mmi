@@ -17,6 +17,7 @@
 #define CPL_LOGS_ON CPL_DIR "/logs.on" /* exists = logging enabled */
 #define CPL_LOGDIR CPL_DIR "/logs" /* log files (only when enabled) */
 #define CPL_LIB CPL_DIR "/libcicplay.so"
+#define CPL_XML CPL_DIR "/CPPlugin.xml" /* HMI menu description (HDD, loaded on deferred plugin start) */
 #define CPL_MFI_DIR CPL_DIR "/mfi" /* certificate.p7b + identity.pk8 */
 /* iAP2 PowerSourceUpdate: current the accessory offers the iPhone. 0 = tell it
  * not to charge; 500 = ordinary USB 2.0 data-port current. CPL_CHARGE_TXT
